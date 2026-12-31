@@ -7,3 +7,5 @@ create table entries (
   amount numeric not null,
   created_at timestamptz not null default now()
 );
+alter table entries enable row level security;
+grant select, insert on entries to service_role;
