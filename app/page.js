@@ -3,7 +3,7 @@ export default function Home() {
     <main style={{ maxWidth: 640, margin: "0 auto", padding: "64px 20px", lineHeight: 1.6 }}>
       <h1 style={{ fontSize: 44, fontWeight: 300, margin: 0 }}>Munim</h1>
       <p style={{ fontSize: 18, color: "#c9d6e4" }}>
-        A bookkeeper for small shops that lives in WhatsApp. Text it your sales and expenses,
+        A bookkeeper for small shops that lives in Telegram. Text it your sales and expenses,
         and ask "today" for your profit.
       </p>
       <ul style={{ fontSize: 17 }}>
