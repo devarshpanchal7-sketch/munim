@@ -1,4 +1,4 @@
-export const metadata = { title: "Munim", description: "An AI bookkeeper for small shops, over WhatsApp" };
+export const metadata = { title: "Munim", description: "A bookkeeper for small shops that you text" };
 
 export default function RootLayout({ children }) {
   return (
